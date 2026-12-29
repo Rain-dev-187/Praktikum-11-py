@@ -2,9 +2,9 @@
 
 ## Pengolahan dan Visualisasi Data
 
-- **Nama:** [ISI NAMA]
-- **NPM:** [ISI NPM]
-- **Kelas:** [ISI KELAS]
+- **Nama:** Ahmad Sahrul F
+- **NPM:** 20241320031
+- **Kelas:** A1
 - **Mata Kuliah:** Pemrograman Python
 - **Program Studi:** Sistem Informasi
 
